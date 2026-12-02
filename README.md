@@ -11,7 +11,27 @@ AI/ML Intern @ Annam AI
 🔗 LinkedIn: https://www.linkedin.com/in/rishi1106/
 🔗 GitHub: https://github.com/Rishi1106-Data
 
-## 🧠 Architecture Workflow
+## 📑 Contents
+
+- [📖 Overview](#-overview)
+- [🧠 Architecture Workflow](#-architecture-workflow)
+- [🚀 Features](#-features)
+- [📊 Technical Highlights](#-technical-highlights)
+- [🏗️ Tech Stack](#-tech-stack)
+- [🚀 How to Run](#-how-to-run)
+  - [1. Clone Repository](#1-clone-repository)
+  - [2. Install Dependencies](#2-install-dependencies)
+  - [3. Configure Environment](#3-configure-environment)
+  - [4. Start Server](#4-start-server)
+  - [5. Open API Docs](#5-open-api-docs)
+- [📡 API Example](#-api-example)
+  - [Request](#request)
+  - [Response](#response)
+- [📂 Project Structure](#-project-structure)
+- [🎯 Sample Use Cases](#-sample-use-cases)
+- [📈 Future Improvements](#-future-improvements)
+
+## 📖 Overview
 
 An AI-powered assessment recommendation platform that helps recruiters identify the most relevant SHL assessments for a given job role using Large Language Models (LLMs), semantic search, and retrieval-augmented generation (RAG).
 
